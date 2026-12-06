@@ -3,6 +3,7 @@
 <p align="center"><strong>Full-Stack Developer · React · Python · Flask · SQL</strong></p>
 
 <p align="center">
+  <a href="https://ryan-mbugua-portfolio-pphe3i.freebuff.site"><img alt="Open to work: junior full-stack roles" src="https://img.shields.io/badge/Open%20to%20work-Junior%20full--stack%20roles-2ea44f?style=flat-square"></a>
   <a href="https://ryan-mbugua-portfolio-pphe3i.freebuff.site"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-portfolio-0c0e11?style=flat-square&logo=astro&logoColor=e0b072"></a>
   <a href="https://www.linkedin.com/in/ryan-mbugua-ng-ang-a-b62693431"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ryan.nganga@student.moringaschool.com"><img alt="Email" src="https://img.shields.io/badge/Email-say%20hello-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
